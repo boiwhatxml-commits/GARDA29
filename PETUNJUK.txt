@@ -1,0 +1,41 @@
+GARDA 29 VEHICLE MAINTENANCE — OFFLINE EDITION
+================================================
+
+APLIKASI INI SUDAH TIDAK MEMERLUKAN SUPABASE, LOGIN ONLINE, API KEY, ATAU HOSTING.
+Seluruh data disimpan lokal di browser/perangkat menggunakan IndexedDB.
+
+FITUR
+- Dashboard armada.
+- Data kendaraan, foto kendaraan, nomor rangka/mesin, PIC, odometer, kondisi.
+- Jadwal servis dan pajak/STNK.
+- Riwayat pemeliharaan, foto kerusakan, foto pekerjaan servis, foto nota.
+- Pengisian BBM: tanggal, kendaraan, jenis BBM, odometer, liter, biaya, SPBU,
+  catatan dan foto bukti pembelian (wajib).
+- Laporan biaya pemeliharaan dan BBM, cetak / simpan PDF.
+- Backup dan pemulihan seluruh data beserta foto melalui satu file JSON.
+- Hapus seluruh data dengan konfirmasi.
+
+CARA MEMULAI DI ANDROID
+1. Download ZIP dan ekstrak menggunakan Files / pengelola file.
+2. Buka folder hasil ekstrak, lalu buka index.html dengan Chrome.
+3. Izinkan penyimpanan jika browser meminta izin.
+4. Gunakan aplikasi. Tidak perlu akun, server, database online, atau koneksi internet.
+5. Untuk menghindari kehilangan data, buka menu Backup & Pemulihan dan lakukan
+   Download Backup Data secara berkala.
+
+CATATAN PENTING ANDROID
+- Mode offline ini menyimpan data di penyimpanan browser Chrome pada perangkat itu.
+- Jangan hapus data aplikasi/browser Chrome atau data situs, karena dapat menghapus database.
+- File backup JSON sebaiknya disalin ke Google Drive, komputer, atau flashdisk.
+- Untuk memindahkan ke HP lain: buka aplikasi di HP baru lalu pilih Pulihkan Backup.
+- Aplikasi lokal yang dibuka langsung dari file manager tidak dapat memasang service worker
+  PWA secara standar. Karena tidak menggunakan hosting, jalankan index.html dari folder
+  hasil ekstrak; pemasangan ikon PWA Android tidak dijamin oleh browser untuk file lokal.
+- Agar benar-benar menjadi APK yang terpasang mandiri tanpa hosting, perlu dibungkus
+  menjadi aplikasi Android (APK/WebView) dan ditandatangani. Paket ini adalah aplikasi
+  web offline siap dijalankan, bukan APK.
+
+BATAS FOTO
+- Maksimal 8 MB per foto. Foto disimpan sebagai Blob di IndexedDB.
+- Kapasitas aktual mengikuti ruang penyimpanan yang diizinkan browser/perangkat.
+- Backup berisi seluruh foto, sehingga file JSON dapat berukuran besar.

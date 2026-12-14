@@ -1,0 +1,64 @@
+GARDA 29 VEHICLE MAINTENANCE — PWA GITHUB PAGES
+================================================
+
+PAKET INI SUDAH DISIAPKAN UNTUK DIPUBLIKASIKAN MELALUI GITHUB PAGES DAN
+DIPASANG SEBAGAI PWA (PROGRESSIVE WEB APP) DI ANDROID.
+
+FITUR APLIKASI
+- Dashboard inventaris kendaraan.
+- Data kendaraan dan foto kendaraan.
+- Catatan pemeliharaan, foto kerusakan, foto bukti servis, dan foto nota.
+- Pengisian BBM, termasuk foto bukti pembelian BBM.
+- Jadwal servis dan pajak/STNK.
+- Rekap laporan dan cetak/simpan PDF.
+- Backup dan pemulihan data beserta foto melalui file JSON.
+- Penyimpanan data lokal menggunakan IndexedDB.
+- Cache PWA agar aplikasi dapat dibuka offline setelah kunjungan online pertama.
+
+CARA UPLOAD KE GITHUB PAGES
+1. Login atau buat akun di https://github.com/ .
+2. Buat repository baru, misalnya: garda29-vehicle-maintenance
+3. Pilih Public (agar GitHub Pages gratis dapat digunakan dengan mudah).
+4. Ekstrak ZIP ini di komputer.
+5. Upload SEMUA ISI folder hasil ekstrak ke ROOT repository (index.html harus
+   berada langsung di root, bukan di dalam folder tambahan).
+6. Buka Settings > Pages pada repository.
+7. Pada Build and deployment, pilih Deploy from a branch.
+8. Pilih branch main dan folder /(root), lalu klik Save.
+9. Tunggu proses deployment selesai. URL biasanya berbentuk:
+   https://USERNAME.github.io/garda29-vehicle-maintenance/
+   Ganti USERNAME dengan username GitHub milik Anda.
+10. Buka URL tersebut melalui Chrome Android saat online untuk pertama kali.
+
+CARA INSTALL DI ANDROID
+1. Buka URL GitHub Pages melalui Google Chrome Android.
+2. Tunggu halaman selesai dimuat dan service worker selesai mendaftarkan cache.
+3. Ketuk tombol INSTALL APP jika muncul. Jika tidak muncul, buka menu Chrome ⋮
+   lalu pilih Install app atau Tambahkan ke layar utama.
+4. Setelah terpasang, ikon Garda 29 akan muncul di layar aplikasi Android.
+5. Buka aplikasi setidaknya sekali dalam keadaan online sebelum digunakan offline.
+6. Setelah app shell tersimpan, aplikasi dapat dibuka tanpa internet.
+
+PENTING: DATA OFFLINE DAN BATASAN
+- GitHub Pages hanya meng-host file aplikasi statis. Tidak ada database online.
+- Data kendaraan, servis, BBM, dan foto disimpan di IndexedDB browser/perangkat.
+- Data tidak otomatis tersinkron ke perangkat lain dan tidak masuk ke GitHub.
+- Gunakan menu Backup & Pemulihan secara berkala. Simpan file JSON di lokasi aman.
+- Jangan hapus storage/data Chrome atau data situs GitHub Pages karena dapat
+  menghapus database lokal aplikasi.
+- Untuk memindahkan data ke HP lain, gunakan Download Backup Data lalu Pulihkan Backup.
+- Offline tersedia setelah aplikasi dibuka online minimal sekali dan cache selesai.
+- Jika aplikasi diperbarui, buka URL ketika online agar versi baru diunduh.
+- Foto dibatasi 8 MB per file oleh formulir aplikasi.
+- GitHub repository Public berarti kode sumber dapat dilihat publik. Data operasional
+  pengguna tetap berada di perangkat, bukan di repository. Jangan pernah memasukkan
+  data kendaraan, nota, foto, atau backup ke repository GitHub.
+
+TROUBLESHOOTING
+- Jika Install App tidak muncul: pastikan URL menggunakan HTTPS GitHub Pages,
+  manifest.json dan sw.js berada di root, lalu buka ulang di Chrome Android.
+- Jika perubahan belum tampil: buka aplikasi online, refresh, atau tutup dan buka lagi.
+- Jika offline tidak terbuka: buka kembali saat online dan tunggu cache selesai.
+- Jika data tidak muncul: pastikan memakai browser, profil Chrome, dan URL yang sama.
+
+File penting: index.html, manifest.json, sw.js, assets/.
